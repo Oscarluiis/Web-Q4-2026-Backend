@@ -37,7 +37,7 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     // CORS
     builder.Services.AddCors(options =>
     {
-        options.AddPolicy("AllowOrigin", policy =>
+        options.AddPolicy("AllowAll", policy =>
             {
                 policy.AllowAnyOrigin()
                     .AllowAnyMethod()
